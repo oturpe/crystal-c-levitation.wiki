@@ -8,16 +8,22 @@ _NOTE: This listing is neither complete nor final._
 
 ## Main
 
-...
+1. 1x SS49E Hall effect sensor
+1. 2x PN2222 transistor
+2. 2x D44H8 transistor
+3. 2x TS324CD opamp
+4. 1x SE-100-12 power supply
 
 ## Options
 
-...
+1. 1x SS495
+2. 1x SS496
 
 ## Generic
 
 * A range of resistors from 1 kOhm to 1 MOhm
 * A range capacitors with values from 1 nF to 10 uF
+* 
 
 # Rationale
 
@@ -78,6 +84,8 @@ The switching circuit is relatively simple part of the system, requiring only ty
 1. *TS324CD* - Just a quad opamp. This component needs one of the four channels.
 
 ## Electromagnet
+
+Electromagnets seem somewhat difficult to find on the Internet and their specifications are unclear. So it is maybe better to create our own from a steel bolt and coil wire.
 
 ## Magic circuit
 
