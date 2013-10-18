@@ -9,21 +9,22 @@ _NOTE: This listing is neither complete nor final._
 ## Main
 
 1. 1x SS49E Hall effect sensor
-1. 2x PN2222 transistor
+1. 2x PN2222A transistor
 2. 2x D44H8 transistor
+3. 2x 530613B00000G heat sink (or any other for TO-220 components)
 3. 2x TS324CD opamp
-4. 1x SE-100-12 power supply
+4. 1x RS-75-12 power supply
 
 ## Options
 
-1. 1x SS495
-2. 1x SS496
+1. 1x SS495A Hall effect sensor
+2. 1x SS496A Hall effect sensor
 
 ## Generic
 
 * A range of resistors from 1 kOhm to 1 MOhm
 * A range capacitors with values from 1 nF to 10 uF
-* 
+*.1N4148 diodes or similar
 
 # Rationale
 
@@ -73,19 +74,26 @@ Software only, no parts related to this component.
 
 ## Switching circuit
 
-_TODO: Heat sink not included yet._
-
 The switching circuit is relatively simple part of the system, requiring only typical transistor application. Frequencies, voltages and amperage are all well within usual application conditions, so any standard parts can be used. The greatest concern is to amplify microcontroller output current (~ 20 mA) to value high enough to drive the electromagnet.
+
+Power transistor probably needs cooling, so a heat sink is required, too. Can be anything as long as it is suitable for encasing of the power transistor.
 
 ### Suggested components
 
 1. *PN2222* - Small signal transistor capable of unusually high collector current.
 2. *D44H8* - Power transistor with 10 A collector current and good current multiplication.
+3. *530613B00000G* - A heat sink for TO-220 encasing used for D44H8.
 1. *TS324CD* - Just a quad opamp. This component needs one of the four channels.
 
 ## Electromagnet
 
 Electromagnets seem somewhat difficult to find on the Internet and their specifications are unclear. So it is maybe better to create our own from a steel bolt and coil wire.
+
+The electromagnet needs a flyback diode. It can be totally ordinary, but needs to have quite high current rating.
+
+### Suggested components
+
+1. *1N4148* - Flyback diode
 
 ## Magic circuit
 
@@ -101,4 +109,4 @@ The previous machine had problems with power source being too weak. Use a powerf
 
 ### Suggested parts
 
-1. *SE-100-12* - Switching 12 V power supply giving up to 8 A (100 W).
+1. *RS-75-12* - Switching 12 V power supply giving up to 6 A (72 W).
