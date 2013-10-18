@@ -1,0 +1,52 @@
+This page lists required parts and rationale for their choice.
+
+# Listing
+
+The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list.
+
+_NOTE: This listing is neither complete nor final._
+
+## Main
+
+
+## Options
+
+# Rationale
+
+Arguments for choices of parts by system component.
+
+## Position sensor
+
+By top-level design, position sensing is done by magnetic field sensor. Previous machine used a linear Hall effect sensor and it worked OK, so it is sensible to use the same approach. Key word here is linear, Hall effect switches are not good for this application.
+
+There are many different linear Hall effect sensors available. Going through their datasheets it seems that the best practice is quite stabilized and most of them operate similarly. Thus, exact choice of the component is probably not important.
+
+The main differences between sensors are supply voltage, temperature coefficients, maximum allowable magnetic field strength and sensitivity.
+
+### Suggested components
+
+1. *SS49E* - Advocates slightly higher magnetic field values than others. Low sensitivity.
+2. *SS495* and *SS496* - Sibling components quite representative of the whole offering, with different sensitivities.
+3. *AD22151* - High-end sensor with adjustable temperature coefficient. 
+
+### Supply voltage
+
+For this application, anything with supply voltage from 5 V is ok. This only leaves out some parts expecting 3 V supply. These are usually surface mounted anyway and thus (for our working habits and tools) harder to work with.
+
+### Temperature coefficient
+
+Temperature coefficient seems to be complicated issue and is sometimes explained in somewhat fuzzy way in datasheets. This is unfortunate as the previous machine apparently suffered from instability when the room temperature was high. Some datasheets claim that the part has some kind of internal automatic compensation, a few advanced models have separate pins that can be used to configure response.
+
+Suggested way forward is to begin with the simple parts and, in case of problems, have a compensated part ready at hand.
+
+### Maximum allowable magnetic field strength
+
+Looking at the datasheets, it seems that this issue is minor. Many do not even give any value. It seems that this characteristic is usually not the limiting factor.
+
+Suggested approach is to select parts without paying too much attention to this parameter, but have one spare component ready at hand that has an exceptionally high value.
+
+### Sensitivity
+
+Sensitivity varies between different sensors from 1.4 mV/G to 3.3 mV/G. This value has direct effect on the operation: too high value might mean that sensor reading reaches a minumum or maximum value at positions where the rest of the system could still react if it only got meaningful sensor readings. On the other hand, a low values means that granularity of position information is low and thus any reaction to position is less precise.
+
+It is unknown what is the optimal sensitivity for this application, thus it makes sense to have different options available. 
