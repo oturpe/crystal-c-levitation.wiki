@@ -2,7 +2,7 @@ This page lists required parts and rationale for their choice. Hardware only, so
 
 # Listing
 
-The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list. Some components are so generic that it is the best to get them as a lump.
+The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list. Some components are so generic that it is the best to get them as a lump - they are also so common that they are certainly available from any electronics component store.
 
 _NOTE: This listing is neither complete nor final._
 
