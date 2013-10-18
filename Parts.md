@@ -16,7 +16,7 @@ _NOTE: This listing is neither complete nor final._
 
 # Rationale
 
-Arguments for choices of parts by system component. To simplyfy getting the parts, Mauser catalog was used when selecting parts, so that everything can be ordered from one place.
+Arguments for choices of parts by system component. To simplyfy getting the parts, [Mouser](http://mouser.com) catalog was used when selecting parts, so that everything can be ordered from one place.
 
 ## Position sensor
 
