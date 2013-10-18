@@ -93,4 +93,4 @@ The previous machine had problems with power source being too weak. Use a powerf
 
 ### Suggested parts
 
-1. *SE-100-12* - Switching 12 V power supply giving up to 8 A.
+1. *SE-100-12* - Switching 12 V power supply giving up to 8 A (100 W).
