@@ -4,7 +4,7 @@ This page lists required parts and rationale for their choice. Hardware only, so
 
 The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list. Some components are so generic that it is the best to get them as a lump - they are also so common that they are certainly available from any electronics component store.
 
-_NOTE: This listing is neither complete nor final._
+_NOTE: This listing does not (yet) contain the optional "current limiting" circuit for electromagnet, as it has not been designed or specified yet._
 
 ## Main
 
@@ -90,6 +90,8 @@ Power transistor probably needs cooling, so a heat sink is required, too. Can be
 Electromagnets seem somewhat difficult to find on the Internet and their specifications are unclear. So it is maybe better to create our own from a steel bolt and coil wire.
 
 The electromagnet needs a flyback diode. It can be totally ordinary, but needs to have quite high current rating.
+
+_NOTE: Optional current limiting circuit has not been designed or specified yet._
 
 ### Suggested components
 
