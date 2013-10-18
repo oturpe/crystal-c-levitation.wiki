@@ -1,5 +1,11 @@
 # Crystal C levitation machine
 
+## Index
+
+Links to other pages in this wiki:
+
+[[Parts list]]
+
 ## Description
 
 The levitation machine is responsible for hanging the levitating object in air. Levitation is to achieved by feedback loop involving electromagnet creating the uplifting force and magnetic field sensor providing position input. This design requires the levitating object (or part of it) to be magnetic. The usual design for this kind of machine puts the levitating object hanging below the machine as this is easier to balance than the opposite orientation of sustaining the object above the machine.
