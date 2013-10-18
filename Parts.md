@@ -1,4 +1,4 @@
-This page lists required parts and rationale for their choice.
+This page lists required parts and rationale for their choice. Hardware only, software to be defined later/elsewhere as it is easier to procure.
 
 # Listing
 
@@ -8,8 +8,11 @@ _NOTE: This listing is neither complete nor final._
 
 ## Main
 
+...
 
 ## Options
+
+...
 
 # Rationale
 
@@ -50,3 +53,7 @@ Suggested approach is to select parts without paying too much attention to this 
 Sensitivity varies between different sensors from 1.4 mV/G to 3.3 mV/G. This value has direct effect on the operation: too high value might mean that sensor reading reaches a minumum or maximum value at positions where the rest of the system could still react if it only got meaningful sensor readings. On the other hand, a low values means that granularity of position information is low and thus any reaction to position is less precise.
 
 It is unknown what is the optimal sensitivity for this application, thus it makes sense to have different options available. 
+
+## Controller
+
+Software only, no parts related to this component.
