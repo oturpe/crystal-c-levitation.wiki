@@ -24,7 +24,7 @@ By top-level design, position sensing is done by magnetic field sensor. Previous
 
 There are many different linear Hall effect sensors available. Going through their datasheets it seems that the best practice is quite stabilized and most of them operate similarly. Thus, exact choice of the component is probably not important.
 
-The main differences between sensors are supply voltage, temperature coefficients, maximum allowable magnetic field strength and sensitivity.
+The main differences between sensors are supply voltage, temperature coefficients, maximum allowable magnetic field strength and sensitivity. List of suggested component below, followed by analysis of each of the parameters.
 
 ### Suggested components
 
