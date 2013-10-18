@@ -67,6 +67,8 @@ Software only, no parts related to this component.
 
 ## Switching circuit
 
+_TODO: Heat sink not included yet._
+
 The switching circuit is relatively simple part of the system, requiring only typical transistor application. Frequencies, voltages and amperage are all well within usual application conditions, so any standard parts can be used. The greatest concern is to amplify microcontroller output current (~ 20 mA) to value high enough to drive the electromagnet.
 
 ### Suggested components
