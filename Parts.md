@@ -73,9 +73,9 @@ The switching circuit is relatively simple part of the system, requiring only ty
 
 ### Suggested components
 
-*PN2222* - Small signal transistor capable of unusually high collector current.
-*D44H8* - Power transistor with 10 A collector current and good current multiplication.
-1.*TS324CD* - Just a quad opamp. This component needs one of the four channels.
+1. *PN2222* - Small signal transistor capable of unusually high collector current.
+2. *D44H8* - Power transistor with 10 A collector current and good current multiplication.
+1. *TS324CD* - Just a quad opamp. This component needs one of the four channels.
 
 ## Electromagnet
 
@@ -85,7 +85,7 @@ This part is assembled of resistors, capacitors and operational amplifiers. Resi
 
 ### Suggested parts
 
-1.*TS324CD* - Just a quad opamp. This application needs one channel.
+1. *TS324CD* - Just a quad opamp. This application needs one channel.
 
 ## Power source
 
