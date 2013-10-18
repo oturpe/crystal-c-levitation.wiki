@@ -2,7 +2,7 @@ This page lists required parts and rationale for their choice. Hardware only, so
 
 # Listing
 
-The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list.
+The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list. Some components are so generic that it is the best to get them as a lump.
 
 _NOTE: This listing is neither complete nor final._
 
@@ -13,6 +13,11 @@ _NOTE: This listing is neither complete nor final._
 ## Options
 
 ...
+
+## Generic
+
+* A range of resistors from 1 kOhm to 1 MOhm
+* A range capacitors with values from 1 nF to 10 uF
 
 # Rationale
 
@@ -35,6 +40,8 @@ The main differences between sensors are supply voltage, temperature coefficient
 ### Supply voltage
 
 For this application, anything with supply voltage from 5 V is ok. This only leaves out some parts expecting 3 V supply. These are usually surface mounted anyway and thus (for our working habits and tools) harder to work with.
+
+If microcontroller and sensor end up using different voltages, there may be need to do an analogue voltage conversion between sensor output and microcontroller input. This is a simple noninverting amplifier application, realizable with any operational amplifier.
 
 ### Temperature coefficient
 
@@ -66,8 +73,17 @@ The switching circuit is relatively simple part of the system, requiring only ty
 
 *PN2222* - Small signal transistor capable of unusually high collector current.
 *D44H8* - Power transistor with 10 A collector current and good current multiplication.
+1.*TS324CD* - Just a quad opamp. This component needs one of the four channels.
 
 ## Electromagnet
+
+## Magic circuit
+
+This part is assembled of resistors, capacitors and operational amplifiers. Resistors and capacitors come from generic components, operational amplifiers. Opamps' only function is to amplify the signal to counter attenuation from other parts of magic circuit, so basically any model do. Note that this function may possibly be combined with amplification needed in position sensor, either by using two channels of the same opamp IC or by even doing both at the same time using only one channel.
+
+### Suggested parts
+
+1.*TS324CD* - Just a quad opamp. This application needs one channel.
 
 ## Power source
 
