@@ -24,7 +24,7 @@ _NOTE: This listing is neither complete nor final._
 
 * A range of resistors from 1 kOhm to 1 MOhm
 * A range capacitors with values from 1 nF to 10 uF
-*.1N4148 diodes or similar
+* More than one 1N4148 diode (or similar)
 
 # Rationale
 
