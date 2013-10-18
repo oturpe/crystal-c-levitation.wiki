@@ -4,7 +4,7 @@
 
 Links to other pages in this wiki:
 
-[[Parts list]]
+[[Parts]]
 
 ## Description
 
