@@ -66,3 +66,13 @@ The switching circuit is relatively simple part of the system, requiring only ty
 
 *PN2222* - Small signal transistor capable of unusually high collector current.
 *D44H8* - Power transistor with 10 A collector current and good current multiplication.
+
+## Electromagnet
+
+## Power source
+
+The previous machine had problems with power source being too weak. Use a powerful one this time. Proper operating voltage for electromagnet is 12 V and Arduino can handle that too. Electromagnets required amperage is not known, but to be on the safe side 5 A is assumed.
+
+### Suggested parts
+
+1. *SE-100-12* - Switching 12 V power supply giving up to 8 A.
