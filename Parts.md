@@ -57,3 +57,12 @@ It is unknown what is the optimal sensitivity for this application, thus it make
 ## Controller
 
 Software only, no parts related to this component.
+
+## Switching circuit
+
+The switching circuit is relatively simple part of the system, requiring only typical transistor application. Frequencies, voltages and amperage are all well within usual application conditions, so any standard parts can be used. The greatest concern is to amplify microcontroller output current (~ 20 mA) to value high enough to drive the electromagnet.
+
+### Suggested components
+
+*PN2222* - Small signal transistor capable of unusually high collector current.
+*D44H8* - Power transistor with 10 A collector current and good current multiplication.
