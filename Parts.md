@@ -16,6 +16,7 @@ _NOTE: This listing does not (yet) contain the optional "current limiting" circu
 3. 2x 530613B00000G heat sink (or any other for TO-220 components)
 3. 2x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
 4. 1x [RS-75-12](http://www.meanwell.com/search/RS-75/RS-75-spec.pdf) power supply
+6. 1x CP0010R5000KB14 (or any other 500 mOhm power resistor with P>3.125 W)
 
 ## Options
 
@@ -117,3 +118,13 @@ The previous machine had problems with power source being too weak. Use a powerf
 ### Suggested parts
 
 1. *RS-75-12* - Switching 12 V power supply giving up to 6 A (72 W).
+
+## Current limiter
+
+This plan in based on the software option. Then, only required component is the current sense resistor. Requirements are that is should have clearly less resistance than the electromagnet and be able to dissipate heat generated.
+
+Assuming maximum continuous current of 2.5 A and resistor value of 0.5 Ohm, P=RI² gives limit of P>3.125 W.
+
+### Suggested aprts
+
+1. *CP0010R5000KB14* - 500 mOhm 10 W current sense resistor
