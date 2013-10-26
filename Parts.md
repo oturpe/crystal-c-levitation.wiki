@@ -4,21 +4,26 @@ This page lists required parts and rationale for their choice. Hardware only, so
 
 The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list. Some components are so generic that it is the best to get them as a lump - they are also so common that they are certainly available from any electronics component store.
 
+Parts in this list represent actual components used in the project, sometimes different from what is listed in rational below. Differences are the result of availability of components and search for quick delivery times.
+
 _NOTE: This listing does not (yet) contain the optional "current limiting" circuit for electromagnet, as it has not been designed or specified yet._
 
 ## Main
 
-1. 1x SS49E Hall effect sensor
-1. 2x PN2222A transistor
-2. 2x D44H8 transistor
+1. 1x [SS49E](http://sensing.honeywell.com/honeywell-sensing-ss39et-ss49e-ss59et-product-sheet-005850-3-en.pdf) Hall effect sensor
+1. 2x [PN2222A](http://www.fairchildsemi.com/ds/PN/PN2222A.pdf) transistor
+2. 2x [D44H8](http://www.fairchildsemi.com/ds/D4/D44H8.pdf) transistor
 3. 2x 530613B00000G heat sink (or any other for TO-220 components)
-3. 2x TS324CD opamp
-4. 1x RS-75-12 power supply
+3. 2x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
+4. 1x [RS-75-12](http://www.meanwell.com/search/RS-75/RS-75-spec.pdf) power supply
 
 ## Options
 
-1. 1x SS495A Hall effect sensor
-2. 1x SS496A Hall effect sensor
+Crossed-over parts were part of the optionals listing, but not procured due to availability or delivery time problems.
+
+1. ~~1x [SS495A](http://sensing.honeywell.com/index.php?ci_id=50313) Hall effect sensor~~
+2. ~~1x [SS496A](http://sensing.honeywell.com/index.php?ci_id=50313) Hall effect sensor~~
+3. 1x [AD22151](http://www.analog.com/static/imported-files/data_sheets/AD22151.pdf) Hall effect sensor
 
 ## Generic
 
