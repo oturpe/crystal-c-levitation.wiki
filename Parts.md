@@ -14,7 +14,6 @@ Parts in this list represent actual components used in the project, sometimes di
 3. 2x 530613B00000G heat sink (or any other for TO-220 components)
 3. 2x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
 4. 1x [RS-75-12](http://www.meanwell.com/search/RS-75/RS-75-spec.pdf) power supply
-6. 1x CP0010R5000KB14 (or any other 500 mOhm power resistor with P>3.125 W)
 
 ## Options
 
@@ -23,6 +22,7 @@ Crossed-over parts were part of the optionals listing, but not procured due to a
 1. ~~1x [SS495A](http://sensing.honeywell.com/index.php?ci_id=50313) Hall effect sensor~~
 2. ~~1x [SS496A](http://sensing.honeywell.com/index.php?ci_id=50313) Hall effect sensor~~
 3. 1x [AD22151](http://www.analog.com/static/imported-files/data_sheets/AD22151.pdf) Hall effect sensor
+6. 1x CP0010R5000KB14 (or any other 500 mOhm power resistor with P>3.125 W)
 
 ## Generic
 
