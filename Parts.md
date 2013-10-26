@@ -110,7 +110,7 @@ This part is assembled of resistors, capacitors and operational amplifiers. Resi
 
 1. *TS324CD* - Just a quad opamp. This application needs one channel.
 
-## Power source
+## Power supply
 
 The previous machine had problems with power source being too weak. Use a powerful one this time. Proper operating voltage for electromagnet is 12 V and Arduino can handle that too. Electromagnets required amperage is not known, but to be on the safe side 5 A is assumed.
 
