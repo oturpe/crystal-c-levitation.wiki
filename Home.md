@@ -42,48 +42,8 @@ Feedback loop is as follows:
 
 Supporting components include:
 
-1. [[Power source]]
+1. [[Power supply]]
 2. The previous machine would not work without additional part called [[magic circuit]] added to the feedback loop. _TODO: Find out if the new plans require this component, find its standard name and find out what it does and how._
-
-### The levitating object
-
-As the levitation machine exists to levitate this object, its characteristics are mostly defined externally. The only known requirement is that is must be reactive to magnetic field. Probably the best way to achieve this is to put a permanent magnet in.
-
-Capabilities of the levitation machine also put limits to weight and size of this object. What is achievable is not yet knows.
-
-### Position sensor
-
-This component reacts to object position by sensing changes in magnetic field strength. These changes are caused by movement of magnet contained in the object. The simple solution is to use a Hall effect sensor, probably available as a single component with no externals needed.
-
-Readings from the sensor component are fed to software, which may perform e.g. normalization of readings.
-
-Voltage requirements may differ from other components, expected to be +5 V.
-
-Sensor is subject to interference by at least the electromagnet, whose strength also varies. This has to be taken into account in construction. It seems that it would be desirable if the levitating object would have a quite strong magnet so that it would be the main influence.
-
-### Controller
-
-A software-only components responsible for collecting position readings and determining the best amount of pull to extorted on the levitating object. These values are output as duty cycle values, i.e. a relative value within interval (0...1) representing fraction of maximal pull to be exerted.
-
-This software component has not yet been designed, but it will probably be a PID controller or some variant of them.
-
-### Switching circuit
-
-Translates duty cycle values to current variation. Consists of microcontroller output driving a sequence of (probably two) transistors, each capable of controlling successively larger currents until required amperage is reached.
-
-Transistors probably require heat sinks and some external resistors.
-
-### Electromagnet
-
-Electromagnet creates the force lifting the levitating object. It is either self-build by wrapping copper wire around ferrous core or acquired ready-made. Electrical characteristics of this component seem to be the most difficult to find out and understand, putting large weight to experimentation. This supports the idea of having various types of wire and ferrous rods available and constructing different versions.
-
-In addition to electromagnet itself, at least a flyback diode is required to handle voltage surges caused when power is switched off (by disconnecting power supply or by the switching circuit). Some sources also say that a power resistor helps to dissipate currents when switching, but whether it is really needed has not yet been determined.
-
-### Power source
-
-Supplies power for other parts. The main problem here is that different components have very different requirements. The big user is electromagnet, probably to be driven from 12 V. If so, the same voltage can feed Arduino microcontroller board, which in turn output 5 V for components with possible lower requirements.
-
-Required amperage remains to be determined. The previous machine operated properly only with power sources with amperage of more than 4 A. It remains to be seen if such high values are required for this one, too. One idea is to add some kind of current limiter to the electromagnet to prevent it from reaching such high currents even in exceptional situations. That kind of circuit has earlier proved useful in solving power supply problems related to stepper motors, which are basically many electromagnets in a ring.
 
 ### Magic circuit
 
