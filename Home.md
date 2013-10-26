@@ -34,16 +34,16 @@ The whole machine is composed of the multiple parts, each possibly containing bo
 
 Feedback loop is as follows:
 
-1. **Levitating object** whose _magnetic field strength_ is read by
-2. **Position sensor**, passing _position values_ to
-3. **Controller**, calculating desirable _duty cycle_ for
-4. **Switching circuit**, which controls _current_ through
-5. **Electromagnet**, which closes the loop by exerting _force_ on the levitating object
+1. [[Levitating object]] whose _magnetic field strength_ is read by
+2. [[Position sensor]], passing _position values_ to
+3. [[Controller]], calculating desirable _duty cycle_ for
+4. [[Switching circuit]], which controls _current_ through
+5. [[Electromagnet]], which closes the loop by exerting _force_ on the levitating object
 
 Supporting components include:
 
-1. **Power source**
-2. The previous machine would not work without additional part called **magic circuit** added to the feedback loop. _TODO: Find out if the new plans require this component, find its standard name and find out what it does and how._
+1. [[Power source]]
+2. The previous machine would not work without additional part called [[magic circuit]] added to the feedback loop. _TODO: Find out if the new plans require this component, find its standard name and find out what it does and how._
 
 ### The levitating object
 
