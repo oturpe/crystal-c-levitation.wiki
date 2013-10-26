@@ -43,4 +43,5 @@ Feedback loop is as follows:
 Supporting components include:
 
 1. [[Power supply]]
-2. The previous machine would not work without additional part called [[magic circuit]] added to the feedback loop. _TODO: Find out if the new plans require this component, find its standard name and find out what it does and how._
+2. (_optional?_)[[Current limiter]] for easy adjustment of electromagnet pull
+3. The previous machine would not work without additional part called [[magic circuit]] added to the feedback loop. _TODO: Find out if the new plans require this component, find its standard name and find out what it does and how._
