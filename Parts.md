@@ -6,8 +6,6 @@ The main list below lists components that were selected in the design phase. To 
 
 Parts in this list represent actual components used in the project, sometimes different from what is listed in rational below. Differences are the result of availability of components and search for quick delivery times.
 
-_NOTE: This listing does not (yet) contain the optional "current limiting" circuit for electromagnet, as it has not been designed or specified yet._
-
 ## Main
 
 1. 1x [SS49E](http://sensing.honeywell.com/honeywell-sensing-ss39et-ss49e-ss59et-product-sheet-005850-3-en.pdf) Hall effect sensor
@@ -96,8 +94,6 @@ Power transistor probably needs cooling, so a heat sink is required, too. Can be
 Electromagnets seem somewhat difficult to find on the Internet and their specifications are unclear. So it is maybe better to create our own from a steel bolt and coil wire.
 
 The electromagnet needs a flyback diode. It can be totally ordinary, but needs to have quite high current rating.
-
-_NOTE: Optional current limiting circuit has not been designed or specified yet._
 
 ### Suggested components
 
