@@ -1,5 +1,7 @@
 This page lists required parts and rationale for their choice. Hardware only, software to be defined later/elsewhere as it is easier to procure.
 
+*NOTE: Currently, this listing only contains parts that are needed for [[magnet-above]] subsystem. Parts that are only used by [[magnet-below]] are missing.*
+
 # Listing
 
 The main list below lists components that were selected in the design phase. To allow exploration and quick solving of problems, options listing has components similar but different from the main ones. These are intended as replacements for parts in the main list. Some components are so generic that it is the best to get them as a lump - they are also so common that they are certainly available from any electronics component store.
