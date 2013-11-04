@@ -1,4 +1,4 @@
-This component reacts to object position by sensing changes in magnetic field strength. These changes are caused by movement of magnet contained in the object. The simple solution is to use a linear Hall effect sensor, probably available as a single component with no externals needed.
+This part of [[magnet-above]] reacts to object position by sensing changes in magnetic field strength. These changes are caused by movement of magnet contained in the object. The simple solution is to use a linear Hall effect sensor, probably available as a single component with no externals needed.
 
 Readings from the sensor component are fed to software, which may perform e.g. normalization of readings.
 
