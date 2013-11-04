@@ -1,4 +1,4 @@
-Function of current limiter is to set the 'average' pull of [[electromagnet]] in a way that is easily adjustable. This is somewhat similar to what [[controller]] does. It may even happen that making the controller adjustable removes the need for this component. Still, it is conceivable that the required adjustments would take controller to its operational limits, causing it to work badly. In such case, a current limiter can be added, moving the controller back to effective area of operation.
+Part of [[magnet-above]] subsystem that sets the 'average' pull of [[upper electromagnet]] in a way that is easily adjustable. This is somewhat similar to what [[controller]] does. It may even happen that making the controller adjustable removes the need for this component. Still, it is conceivable that the required adjustments would take controller to its operational limits, causing it to work badly. In such case, a current limiter can be added, moving the controller back to effective area of operation.
 
 # Problem description
 
