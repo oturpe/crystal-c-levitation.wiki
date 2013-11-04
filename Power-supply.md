@@ -1,4 +1,4 @@
-Supplies power for other parts. The main problem here is that different components have very different requirements. The big user is electromagnet, probably to be driven from 12 V. If so, the same voltage can feed Arduino microcontroller board, which in turn output 5 V for components with possible lower requirements.
+Supplies power for other parts. The main problem here is that different components have very different requirements. The big users are electromagnets, probably to be driven from 12 V. If so, the same voltage can feed Arduino microcontroller board, which in turn output 5 V for components with possible lower requirements.
 
 Required amperage remains to be determined. The previous machine operated properly only with power sources with amperage of more than 4 A. It remains to be seen if such high values are required for this one, too. One idea is to add some kind of current limiter to the electromagnet to prevent it from reaching such high currents even in exceptional situations. That kind of circuit has earlier proved useful in solving power supply problems related to stepper motors, which are basically many electromagnets in a ring.
 
