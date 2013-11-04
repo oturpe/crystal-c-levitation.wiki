@@ -12,12 +12,12 @@ Parts of this subsystem are as follows:
 
 ##  Schematic
 
-Here is a photograph is schematic while somebody draws a proper one with an EDA.
+Here is a photograph of schematic
 
 ![magnet-below schematic](https://raw.github.com/oturpe/crystal-c-levitation/master/resources/wiki/schematics/magnet-below.jpg)
 
-L1 - Electromagnet
-D1 - 1N4148
-Q1 - PN2222A
-Q2 - TIP41C
-R1 - 10 kΩ(?)
+**L1** - Electromagnet<br>
+**D1** - 1N4148<br>
+**Q1** - PN2222A<br>
+**Q2** - TIP41C<br>
+**R1** - 10 kΩ(?)
