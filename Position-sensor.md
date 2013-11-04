@@ -4,5 +4,5 @@ Readings from the sensor component are fed to software, which may perform e.g. n
 
 Voltage requirements may differ from other components, expected to be +5 V.
 
-Sensor is subject to interference by at least the electromagnet, whose strength also varies. This has to be taken into account in construction. It seems that it would be desirable if the levitating object would have a quite strong magnet so that it would be the main influence.
+Sensor is subject to notable interference by at least the [[upper electromagnet]], whose strength also varies. This has to be taken into account in construction. It seems that it would be desirable if the levitating object would have a quite strong magnet so that it would be the main influence.
 
