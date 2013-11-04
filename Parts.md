@@ -49,6 +49,7 @@ The main differences between sensors are supply voltage, temperature coefficient
 1. *SS49E* - Advocates slightly higher magnetic field values than others. Low sensitivity.
 2. *SS495* and *SS496* - Sibling components quite representative of the whole offering, with different sensitivities.
 3. *AD22151* - High-end sensor with adjustable temperature coefficient. 
+4. *TS324CD* - Just a quad opamp. This component needs one of the four channels.
 
 ### Supply voltage
 
@@ -89,7 +90,6 @@ Power transistor probably needs cooling, so a heat sink is required, too. Can be
 1. *PN2222* - Small signal transistor capable of unusually high collector current.
 2. *D44H8* - Power transistor with 10 A collector current and good current multiplication.
 3. *530613B00000G* - A heat sink for TO-220 encasing used for D44H8.
-1. *TS324CD* - Just a quad opamp. This component needs one of the four channels.
 
 ## Electromagnet
 
