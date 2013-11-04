@@ -28,3 +28,23 @@ In open loop desing, magnet-above can carry some of the weight of [[levitating o
 4. [[Magic circuit]] is not needed.
 
 In general, creating a working open loop is much easier than a feedback loop.
+
+## Schematic
+
+Following schematic is good for feedback loop version.
+
+![magnet-above schematic](https://raw.github.com/oturpe/crystal-c-levitation/master/resources/wiki/schematics/magnet-above-feedback.jpg)
+
+**L1** - Electromagnet<br>
+**D1** - 1N4148<br>
+**Q1** - PN2222A<br>
+**Q2** - TIP41C<br>
+**R1** - 10 kΩ(?)<br>
+**R2** - 1 Ω / 10 W<br>
+**C1** - 10 nF(?)<br>
+
+**U1** - SS49E<br>
+**R3** - 10 kΩ(?)<br>
+**U2** - LM324<br>
+**R4** - 100 kΩ(?)<br>
+**R5** - 150 kΩ(?)<br>
