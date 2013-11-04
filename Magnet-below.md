@@ -9,3 +9,15 @@ Parts of this subsystem are as follows:
 
 1. [[Electromagnet ring]] both pushes the levitating object away from ground and stabilizes its axis.
 2. (*Optional*) [[Ring driver]] controls the current in ring electromagnets.
+
+##  Schematic
+
+Here is a photograph is schematic while somebody draws a proper one with an EDA.
+
+![magnet-below schematic](https://raw.github.com/oturpe/crystal-c-levitation/master/resources/wiki/schematics/magnet-below.jpg)
+
+L1 - Electromagnet
+D1 - 1N4148
+Q1 - PN2222A
+Q2 - TIP41C
+R1 - 10 kΩ(?)
