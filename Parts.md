@@ -12,7 +12,7 @@ Parts in this list represent actual components used in the project, sometimes di
 
 1. 1x [SS49E](http://sensing.honeywell.com/honeywell-sensing-ss39et-ss49e-ss59et-product-sheet-005850-3-en.pdf) Hall effect sensor
 1. 2x [PN2222A](http://www.fairchildsemi.com/ds/PN/PN2222A.pdf) transistor
-2. 2x [D44H8](http://www.fairchildsemi.com/ds/D4/D44H8.pdf) transistor
+2. 2x [TIP41C](http://pdf.datasheetcatalog.com/datasheet/stmicroelectronics/4144.pdf) transistor
 3. 2x 530613B00000G heat sink (or any other for TO-220 components)
 3. 2x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
 4. 1x [RS-75-12](http://www.meanwell.com/search/RS-75/RS-75-spec.pdf) power supply
