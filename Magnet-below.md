@@ -17,7 +17,7 @@ Here is a photograph of schematic
 ![magnet-below schematic](https://raw.github.com/oturpe/crystal-c-levitation/master/resources/wiki/schematics/magnet-below.jpg)
 
 **L1** - Electromagnet<br>
-**D1** - [1N4148](http://www.vishay.com/docs/81857/1n4148.pdf)<br>
+**D1** - [SR560](http://www.eicsemi.com/datasheet/SR520_6.pdf)<br>
 **Q1** - [PN2222A](http://www.fairchildsemi.com/ds/PN/PN2222A.pdf)<br>
-**Q2** - [TIP41C](http://pdf.datasheetcatalog.com/datasheet/stmicroelectronics/4144.pdf)<br>
+**Q2** - [TIP41C](http://www.st.com/web/en/resource/technical/document/datasheet/CD00142950.pdf)<br>
 **R1** - 10 kΩ(?)
