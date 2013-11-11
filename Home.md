@@ -8,9 +8,11 @@ Links to other pages in this wiki:
 
 ## Description
 
-The levitation machine is responsible for hanging the levitating object in air. Levitation is to achieved by electromagnets. Magnets are to be positioned either below or above the levitating object. Placing magnets below has the desirable property of easy control: more magnetic field simply means higher levitation position. Placing magnets above has the desirable property of easy balancing:magnet simply pulls upwards and object 'hangs' in the magnetic field with no risk of tipping.
+The levitation machine is responsible for hanging the levitating object in air. Levitation is to achieved by electromagnets. Magnets are to be positioned either below or above the levitating object.
 
-For magnet-above configuration, levitation is achieved by feedback loop involving electromagnet creating the uplifting force and a sensor providing position input. This design requires the levitating object (or parts of it) to be magnetic. For magnet-below configuration, levitation is achieved by putting electromagnets in ring shape. creating a 'valley' of slightly weaker magnetic field in the middle.
+For magnet-above configuration, levitation is achieved by feedback loop involving electromagnet creating the uplifting force and a sensor providing position input. This design requires the levitating object (or parts of it) to be either ferromagnetic or permanent magnets.
+
+For magnet-below configuration, levitation is achieved by putting electromagnets in ring shape. Then varying push from different magnets could conceivably help prevent the levitating object from tipping over. It seems that some form of control is required even in this case. How such a design could be made to work is unknown.
 
 The object is described as follows (more details to be added later):
 
