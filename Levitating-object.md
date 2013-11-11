@@ -8,4 +8,4 @@ Preliminary testing with model object gives the following weights:
 2. empty glass container **220 g**
 3. liquid inside **260 g**
 
-Thus grand total is **660 g** of levitating mass.
+Thus grand total is **640 g** of levitating mass.
