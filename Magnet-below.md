@@ -5,6 +5,8 @@ generating push away from ground, is not stable: At slightest deviation from the
 
 Problems of single magnet as described above can be hopefully avoided by using a ring. Then. each magnet in the ring contributes some push for the object levitating in the center of the ring. They also provide stability, for if the object's stable position is disturbed, one side of it moves nearer to magnets at that side, whereas in the opposite side distance to electromagnets increase. This creates a torque that pushes the object back to stable position.
 
+Anyhow, it seems that this kind of arrangement is not stable. 
+
 Parts of this subsystem are as follows:
 
 1. [[Electromagnet ring]] both pushes the levitating object away from ground and stabilizes its axis.
@@ -12,9 +14,12 @@ Parts of this subsystem are as follows:
 
 ##  Schematic
 
+Schematic for driver circuit of one electromagnet.
+
 **D1** - [SR560](http://www.eicsemi.com/datasheet/SR520_6.pdf)<br>
 **Q1** - [PN2222A](http://www.fairchildsemi.com/ds/PN/PN2222A.pdf)<br>
 **Q2** - [TIP41C](http://www.st.com/web/en/resource/technical/document/datasheet/CD00142950.pdf)<br>
-**R2** - 10 kΩ
+**R2** - 10 kΩ<br>
+
 ![magnet-below schematic](https://raw.github.com/oturpe/crystal-c-levitation/master/resources/wiki/schematics/driver.jpg)
 
