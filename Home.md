@@ -26,9 +26,9 @@ Additional magnets may be added for enabling some kind of movement for the objec
 
 ## Prior work
 
-In 2012, a machine with similar properties was successfully constructed in magnet-above style. It was constructed with low-level and mostly recycled technology, i.e. without using a microcontroller. It could levitate a small object of dimensions approximately 1 cm × 1 cm × 1 cm weighing no more than a few grams. Air gap between lowest part of the machine and the object was about 2 cm. Levitation could last for hours uninterrupted without requiring any human action.
+### Own
 
-_TODO: Add links to web sites that were referenced while this first machine was built._
+In 2012, a machine with similar properties was successfully constructed in magnet-above style. It was constructed with low-level and mostly recycled technology, i.e. without using a microcontroller. It could levitate a small object of dimensions approximately 1 cm × 1 cm × 1 cm weighing no more than a few grams. Air gap between lowest part of the machine and the object was about 2 cm. Levitation could last for hours uninterrupted without requiring any human action.
 
 It is expected that the new machine performs better than the old one due to following reasons:
 
@@ -36,6 +36,12 @@ It is expected that the new machine performs better than the old one due to foll
 1. Control in magnet-above will be implemented in software, presumably allowing more appropriate reactions to changes in position.
 2. Power supply and usage will be designed more carefully, presumably allowing better utilization of electromagnet.
 3. Experience from already building a working machine speeds up construction, leaving more time for experimentation and optimization.
+
+### Others
+
+Tesla Downunder has built and documented a [machine][tdu] capable of lifting things of weights attempted in this project using only magnet-above. It can be used as a reference for selecting part values.
+
+[tdu]: http://tesladownunder.com/Magnetic%20levitation.htm#Magnetic%20Levitation%20Mk%20II
 
 ## System description
 
