@@ -6,6 +6,8 @@ High frequency of [[switching circuit]] pulse-width modulation gives cleaner out
 
 [SS49E][ss49e] sensor reports response time of 3 μs and [Arduino reference reports][arduino] analog read time of 100 μs, much faster than 'hundreds of Hz' suggested in [[switching circuit]] discussion of electromagnet inductance.
 
+Test results for tests run for this case can be found at ??? (_TODO: Add test results to Git_).
+
 Possible solutions to this problem include:
 
 1. Sensor readings could be smoothed by reading sensor multiple times in a row and returning the average. This can be combined with small delays between readings.
