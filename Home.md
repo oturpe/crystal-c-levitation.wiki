@@ -4,8 +4,8 @@
 
 Links to other pages in this wiki:
 
-[[Parts]]
-[[Tradeoffs]]
+* [[Parts]]
+* [[Tradeoffs]]
 
 ## Description
 
