@@ -8,3 +8,4 @@ Prescaling by e.g. opamp noninverting amplifier circuit may be required.
 
 To keep sensor close to permanent magnet in the levitating object, the best position for the sensor is right below the [[upper electromagnet]]. As magnet strength varies, this is a source of considerable interference to position signal.. This has to be taken into account in construction. It seems that it would be desirable if the levitating object would have a quite strong magnet so that it would be the main influence. Some designs also try to cancel interference by the electromagnet by using two Hall effect sensors, one above and one below the magnet and use the difference as input to next stages. This approach may be followed in this project also if needed.
 
+When deciding on the exact way to read position from sensor-developed voltage to microcontroller, the PWM frequency issue described in [[tradeoffs]] page must be taken into account.
