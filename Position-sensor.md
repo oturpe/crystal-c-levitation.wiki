@@ -11,6 +11,6 @@ Readings from the sensor component are fed to software, which may perform e.g. n
 
 Voltage requirements may differ from other components, expected to be +5 V. This in fact makes things easier as the microcontroller also runs on 5 V, so output is compatible with microcontroller input.
 
-Prescaling by e.g. opamp noninverting amplifier circuit may be required.
+As voltage changes are quite small and microcontroller ADC resolution is finite, it might be beneficial to do analog amplification of the signal first Using two sensors, the best solution would probably be to get the voltage difference between sensors with an opamp circuit. The circuit can be a simple voltage substractor or more advanced instrumentation amplifier depending on quality of sensor output. The same opamp circuit can then also do the amplification.
 
 When deciding on the exact way to read position from sensor-developed voltage to microcontroller, the PWM frequency issue described in [[tradeoffs]] page must be taken into account. Current best understanding is to perform smoothing by reading sensor three times with 10 ms delays and averaging.
