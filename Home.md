@@ -12,6 +12,8 @@ For magnet-above configuration, levitation is achieved by feedback loop involvin
 
 For magnet-below configuration, levitation is achieved by putting electromagnets in ring shape. Then varying push from different magnets could conceivably help prevent the levitating object from tipping over. It seems that some form of control is required even in this case. How such a design could be made to work is unknown.
 
+This machine is built using the magnet-above configuration as it is known to work and seems to be easier to implement than magnet-below.
+
 The object is described as follows (more details to be added later):
 
 > Specially designed bottle made of crystal glass (app. 10x10cm big) with specially designed drug inside.
@@ -41,6 +43,10 @@ Tesla Downunder has built and documented a [machine][tdu] capable of lifting thi
 
 [tdu]: http://tesladownunder.com/Magnetic%20levitation.htm#Magnetic%20Levitation%20Mk%20II
 
+Different levitation projects collected by Hack N Mod [here][hacknmolev].
+
+[hacknmodlev]:http://hacknmod.com/hack/how-to-controlled-levitation-using-magnets-microcontrollers/
+
 ## System description
 
-The whole system consists of following subsystems: [[magnet-above]], [[magnet-below]] and [[power supply]]. Note that there is only one microcontroller serving all components.
+The whole system consists of following subsystems: [[magnet-above]] and [[power supply]]. Note that there is only one microcontroller serving all components.
