@@ -42,7 +42,7 @@ Tesla Downunder has built and documented a [machine][tdu] capable of lifting thi
 
 [tdu]: http://tesladownunder.com/Magnetic%20levitation.htm#Magnetic%20Levitation%20Mk%20II
 
-Different levitation projects collected by Hack N Mod [here][hacknmolev].
+Different levitation projects collected by Hack N Mod [here][hacknmodlev].
 
 [hacknmodlev]:http://hacknmod.com/hack/how-to-controlled-levitation-using-magnets-microcontrollers/
 
