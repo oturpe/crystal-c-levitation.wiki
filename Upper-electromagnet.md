@@ -4,6 +4,6 @@ In addition to electromagnet itself, a flyback diode is required to handle volta
 
 As power dissipation in the electromagnet may get quite high (Tesla Downunder quotes 240 W!), some form of cooling is probably needed. It needs to be determined if this can be achieved passively by connecting the metal core to some kind of heat sink or if active measures (a fan, that is), is needed.
 
-Measurements and material of electromagnet core have effect on strength achievable. Lamination is supposed to reduce eddy currents and thus reduce losses. It remains unknown how big a difference that would cause in this application. Probably high frequency PWM control causes at least some amount of eddy currents. Another possuble problem is core saturation. Some [test results][sattest] seem to indicate that saturation is indeed occuring.
+Measurements and material of electromagnet core have effect on strength achievable. Lamination is supposed to reduce eddy currents and thus reduce losses. It remains unknown how big a difference that would cause in this application. Probably high frequency PWM control causes at least some amount of eddy currents. Another possible problem is core saturation. Some [test results][sattest] seem to indicate that saturation is indeed occurring with some magnets used.
 
 [sattest]: https://github.com/oturpe/crystal-c-levitation/raw/master/resources/wiki/test-results/field_strength.ods
