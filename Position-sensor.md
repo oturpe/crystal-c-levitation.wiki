@@ -24,6 +24,8 @@ Note that positioning of the two sensors is really delicate. Both should be plac
 
 ## Schematic
 
+This schematic is for two-sensor version. Note that the project probably goes forward with a single sensor as it is simpler. Schematic to be updated.
+
 ![Position sensor schematic](https://github.com/oturpe/crystal-c-levitation/raw/master/resources/wiki/schematics/sensor.jpg)
 
 **Sensor_top**, **Sensor_bottom** - [SS49E](http://sensing.honeywell.com/honeywell-sensing-ss39et-ss49e-ss59et-product-sheet-005850-3-en.pdf)<br>
