@@ -32,7 +32,6 @@ In 2012, a machine with similar properties was successfully constructed in magne
 
 It is expected that the new machine performs better than the old one due to following reasons:
 
-4. Using magnet-below configuration presumably allows supporting greater weight as it is not a sensitive control system.
 1. Control in magnet-above will be implemented in software, presumably allowing more appropriate reactions to changes in position.
 2. Power supply and usage will be designed more carefully, presumably allowing better utilization of electromagnet.
 3. Experience from already building a working machine speeds up construction, leaving more time for experimentation and optimization.
