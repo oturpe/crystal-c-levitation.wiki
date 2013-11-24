@@ -1,11 +1,8 @@
 # Crystal C levitation machine
 
-## Index
+This is the project page for [Crystal C][crystalc] levitation machine. Project is still ongoing and this Wiki updated according to (mostly) needs of the project. When finished, this Wiki will stabilize and act as technical documentation of the machine.
 
-Links to other pages in this wiki:
-
-* [[Parts]]
-* [[Tradeoffs]]
+[crystalc]:http://jasha.org
 
 ## Description
 
