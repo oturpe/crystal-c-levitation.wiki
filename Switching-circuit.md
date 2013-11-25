@@ -4,7 +4,7 @@ Microcontroller output is pulse width modulated. As electromagnet is primarily i
 
 Another (and maybe more important) trade-off related to lowering PWM frequency is [[position sensor]] pickup. Lower PWM frequency increases the chance that the values read by the sensor are affected by the phase of PWM during the time reading is taken. See relevant section in [[tradeoffs]] page for details.
 
-Although most power seems to be dissipated in the [[uppen electromagnet]] coil, for safety it is best to connect the power transistor to some kind of heat sink. Resistor (1 kΩ ... 10 kΩ) should be placed in series with microcontroller output to limit current drain as a common-emitter transistor switch will happily drain as much base current as is supplied.
+Although most power seems to be dissipated in the [[upper electromagnet]] coil, for safety it is best to connect the power transistor to some kind of heat sink. Resistor (1 kΩ ... 10 kΩ) should be placed in series with microcontroller output to limit current drain as a common-emitter transistor switch will happily drain as much base current as is supplied.
 
 ## Schematic
 
