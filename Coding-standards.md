@@ -43,15 +43,20 @@ Contents of class are arranged in order of access in order of *public*, *protect
 4. Pure virtual methods
 5. Member variables
 
+Inline functions are defined in separate file with extension `inl`, included in the end of header file.
+
 ```C++
+/**
+ * Example class.
+ */
 class SubClass : public BaseClass {
 
 public:
 
     /**
-     * Does something.
+     * Does something inline.
      */
-    void concreteMethod();
+    inline void inlíneMethod();
 
     /**
      * Does something in a virtual way.
@@ -83,7 +88,7 @@ private:
     /**
      * Private default constructor to prevent usage.
      */
-    MyClass();
+    SubClass();
 
     /** A member variable. */
     int memberVariable;
@@ -91,6 +96,8 @@ private:
     /** Another member variable (a pointer actually). */
     byte * pointerToSomewhere;
 };
+
+#include "SubClass.inl"
 ```
 
 ### Method implementations
