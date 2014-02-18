@@ -43,7 +43,7 @@ Contents of class are arranged in order of access in order of *public*, *protect
 4. Pure virtual methods
 5. Member variables
 
-Inline functions are defined in separate file with extension `inl`, included in the end of header file.
+Inline functions are never defined in the header. The `inl` file containing them must be included in the end of header file.
 
 ```C++
 /**
@@ -102,4 +102,6 @@ private:
 
 ### Method implementations
 
-All method implementations go to source files in same order where they appear in header files. Helper functions and other stuff that is only needed within the source file do not need entry in header files and appear after everything else in the header.
+All method implementations go to source files in same order where they appear in header files. Helper functions and other stuff that is only needed within the source file do not need entry in header files and appear after everything else in the source file.
+
+Extension for regular source files is `cpp` (compiled separately) and for inline definitions `inl` (included in headers).
