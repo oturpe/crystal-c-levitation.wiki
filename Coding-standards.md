@@ -56,7 +56,7 @@ public:
     /**
      * Does something inline.
      */
-    inline void inlíneMethod();
+    inline void inlineMethod();
 
     /**
      * Does something in a virtual way.
