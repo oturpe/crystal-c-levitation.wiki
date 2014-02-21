@@ -2,19 +2,21 @@ This part of [[magnet-above]] reacts to object position by sensing changes in ma
 
 To keep sensor close to permanent magnet in the levitating object, the best position for the sensor is right below the [[upper electromagnet]]. 
 
-At least when using SS49E sensor, voltage must be developed over e.g. 10 kΩ resistor. Otherwise voltage floats and reading are very inaccurate. Adding a resistor seems to be enough. In any case, the voltage subtractor could be replaced by more sensitive instrumentation opamp circuit if as needed.
+At least when using SS49E sensor, voltage must be developed over e.g. 10 kΩ resistor. Otherwise voltage floats and reading are very inaccurate.
 
 Voltage requirements may differ from other components, expected to be +5 V. This in fact makes things easier as the microcontroller also runs on 5 V, so output is compatible with microcontroller input.
 
-When deciding on the exact way to read position from sensor-developed voltage to microcontroller, the PWM frequency issue described in [[tradeoffs]] page must be taken into account. Current best understanding is to perform smoothing by reading sensor three times with 10 ms delays and averaging.
+When deciding on the exact way to read position from sensor-developed voltage to microcontroller, the PWM frequency issue described in [[tradeoffs]] page must be taken into account. Solution is to perform smoothing by reading sensor five times with 10 ms delays and using the rolling average.
 
 ## Two sensors
 
-As magnet strength varies, this is a source of considerable interference to position signal. To counter this, two sensors are used, one above and one below the magnet. The difference between these signals is then caused by changes in levitating object's position. This difference is calculated by opamp acting as voltage subtractor. At the same time, signal is amplified so that microcontroller analog-to-digital conversion resolution is better used.
+_Note: This idea was abandoned as not performing well. Is retained here as additional, historical information._
+
+Strength of magnetic field generted by the electromagnet varies, which is a source of considerable interference to position signal. To counter this, two sensors are used, one above and one below the magnet. The difference between these signals is then caused by changes in levitating object's position. This difference is calculated by opamp acting as voltage subtractor. At the same time, signal is amplified so that microcontroller analog-to-digital conversion resolution is better used.
 
 Note that positioning of the two sensors is really delicate. Both should be placed right in the center of (hopefully symmetrical!) electromagnets core. It also seems that it would be desirable if the levitating object would have a quite strong magnet so that it would be the main influence for Hall effect sensor readings.
 
-## Test data
+### Test data
 
 1. There is some [initial test data][initialtest] available on how well the readings from two sensors cancel each other.
 2. A more complete set of [position reading tests][fulltest] also contains info on this.
@@ -22,9 +24,11 @@ Note that positioning of the two sensors is really delicate. Both should be plac
 [initialtest]: https://github.com/oturpe/crystal-c-levitation/raw/master/resources/wiki/test-results/two_sensors.ods
 [fulltest]: https://github.com/oturpe/crystal-c-levitation/raw/master/resources/wiki/test-results/field_strength.ods
 
-## Schematic
+### Schematic
 
-This schematic is for two-sensor version. Note that the project probably goes forward with a single sensor as it is simpler. Schematic to be updated.
+_Note:This schematic is for two-sensor version. It did not function well and probably the readings should be subtracted using more precise method like [instrumentation amplifier][ia].
+
+[ia]: http://en.wikipedia.org/wiki/Instrumentation_amplifier
 
 ![Position sensor schematic](https://github.com/oturpe/crystal-c-levitation/raw/master/resources/wiki/schematics/sensor.jpg)
 
