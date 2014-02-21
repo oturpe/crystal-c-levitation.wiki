@@ -1,4 +1,4 @@
-_Note: This subsystem was never implemented as the problem it was intented to solve didn't appear. The page is retained as historical document._
+_Note: This subsystem was never implemented as the problem it was intented to solve did not surface. Adjusting the duty cycle of microcontroller PWM and implementing setpoint for [[controller]] was enough to solve this problem. The page is retained as historical document._
 
 Part of [[magnet-above]] subsystem that sets the 'average' pull of [[upper electromagnet]] in a way that is easily adjustable. This is somewhat similar to what [[controller]] does. It may even happen that making the controller adjustable removes the need for this component. Still, it is conceivable that the required adjustments would take controller to its operational limits, causing it to work badly. In such case, a current limiter can be added, moving the controller back to effective area of operation.
 
