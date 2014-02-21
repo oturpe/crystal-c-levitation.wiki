@@ -18,7 +18,7 @@ Supporting components include:
 
 ## Schematic
 
-Following schematic is good for feedback loop version.
+_NOTE: This schematic is out of date, has not been tested and probably does not work.
 
 ![magnet-above schematic](https://raw.github.com/oturpe/crystal-c-levitation/master/resources/wiki/schematics/magnet-above-feedback.jpg)
 
