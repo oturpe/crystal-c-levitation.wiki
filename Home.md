@@ -1,36 +1,42 @@
 # Crystal C levitation machine
 
-This is the project page for [Crystal C][crystalc] levitation machine. Project is still ongoing and this Wiki updated according to (mostly) needs of the project. When finished, this Wiki will stabilize and act as technical documentation of the machine.
+This is the project page for [Jaša][jasa]'s [Crystal C][crystalc] project's levitation machine. Project is still ongoing and this Wiki updated according to (mostly) needs of the project.
 
-[crystalc]:http://jasha.org
+[crystalc]:http://www.crystal-c.org/
+[jasa]: http://jasha.org
+
+When finished, this Wiki will stabilize and act as technical documentation of the machine.
 
 ## Description
 
-The levitation machine is responsible for hanging the levitating object in air. Levitation is to achieved by electromagnets. Magnets are to be positioned either below or above the levitating object.
+The levitation machine is responsible for hanging the levitating object in air. Force required for levitation is created by an electromagnet. The magnet is positioned above the levitating object. Operation is based on a feedback loop involving the electromagnet to create the force and a sensor to provide position input. Stability in directions perpendicular to the axis is automatically conferred by hanging-in-a-string nature of the scheme.
 
-For magnet-above configuration, levitation is achieved by feedback loop involving electromagnet creating the uplifting force and a sensor providing position input. This design requires the levitating object (or parts of it) to be either ferromagnetic or permanent magnets.
+The design requires the levitating object (or parts of it) to be either ferromagnetic or permanent magnets. It was chosen it is known to work and seems to be easier to implement than the other option of placing electromagnets below the levitating object (see [Unimplemented ideas](#unimplemented-ideas)).
 
-For magnet-below configuration, levitation is achieved by putting electromagnets in ring shape. Then varying push from different magnets could conceivably help prevent the levitating object from tipping over. It seems that some form of control is required even in this case. How such a design could be made to work is unknown.
-
-This machine is built using the magnet-above configuration as it is known to work and seems to be easier to implement than magnet-below.
-
-The object is described as follows (more details to be added later):
+The object was initially described as follows:
 
 > Specially designed bottle made of crystal glass (app. 10x10cm big) with specially designed drug inside.
 
-The machine will be controlled by a microcontroller. This is especially important for magnet-above configuration as it involves a feedback loop.
+The final levitating object was actually tall, thin glass vial filled with the Crystal C elixir.
 
-Additional magnets may be added for enabling some kind of movement for the object. Desirable characteristics of movement were described as follows:
 
-> Shaking with power of what is inside
+The machine is controlled by an [Arduino][arduino] microcontroller.
+
+[arduino]: http://arduino.cc/
+
+## System description
+
+The whole system consists of following subsystems: [[magnet-above]] and [[power supply]]. Note that there is only one microcontroller serving all components.
+
+*TODO: Describe ventilation, lights and other externalities.*
 
 ## Prior work
 
 ### Own
 
-In 2012, a machine with similar properties was successfully constructed in magnet-above style. It was constructed with low-level and mostly recycled technology, i.e. without using a microcontroller. It could levitate a small object of dimensions approximately 1 cm × 1 cm × 1 cm weighing no more than a few grams. Air gap between lowest part of the machine and the object was about 2 cm. Levitation could last for hours uninterrupted without requiring any human action.
+In 2012, a machine with similar properties and retroactively named as [version 1](version-numbering#1) of this project was successfully constructed using similar design. It was constructed with low-level and mostly recycled technology, i.e. without using a microcontroller. It could levitate a small object of dimensions approximately 1 cm × 1 cm × 1 cm weighing no more than a few grams. Air gap between lowest part of the machine and the object was about 2 cm. Levitation could last for hours uninterrupted without requiring any human action.
 
-It is expected that the new machine performs better than the old one due to following reasons:
+It was expected that the new machine performs better than the old one due to following reasons:
 
 1. Control in magnet-above will be implemented in software, presumably allowing more appropriate reactions to changes in position.
 2. Power supply and usage will be designed more carefully, presumably allowing better utilization of electromagnet.
@@ -46,6 +52,24 @@ Different levitation projects collected by Hack N Mod [here][hacknmodlev].
 
 [hacknmodlev]:http://hacknmod.com/hack/how-to-controlled-levitation-using-magnets-microcontrollers/
 
-## System description
+## Unimplemented ideas
 
-The whole system consists of following subsystems: [[magnet-above]] and [[power supply]]. Note that there is only one microcontroller serving all components.
+In the beginning of the project there were some ideas that did not make it to the final machine. These are listed below with a short discussion of related problems.
+
+### Magnet below
+
+For magnet-below configuration, levitation is achieved by putting electromagnets in ring shape. Then varying push from different magnets could conceivably help prevent the levitating object from tipping over. It seems that some form of control is required even in this case. [Earnshaw's theorem][earnshaw] even mathematically rules out many passive configurations.
+
+[earnshaw]: http://en.wikipedia.org/wiki/Earnshaw%27s_theorem
+
+Such design was attempted in the initial phases of the project, but abandoned because risk of trying to create control system for it was deemed too high relative to available time. The [old wiki page](magnet-below) for it still remains.
+
+### Shaker
+
+In the planning phase, visible movement of the object was put forth as desirable characteristic of the final piece. The plan was to add additional electromagnets to create the movement. Desired type of movement were described as follows:
+
+> Shaking with power of what is inside
+
+This plan was never put into effect, mainly because getting even the basic construction consumed all the planned time for the project. There were also a concern that intentionally subjecting the levitating object would make it less stable, thus more prone to fall.
+
+To some degree, the movement is present in final product in the form of somewhat unpredictable oscillation the levitating object experiences when in the machine. 
