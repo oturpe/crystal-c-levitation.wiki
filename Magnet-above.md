@@ -91,7 +91,7 @@ Upper electromagnet creates the force lifting [levitating object](#levitating-ob
 
 Electromagnets can be acquired factory-made, but as determining good values was difficult, the decision was to build one. This was by far the most time-consuming part of the project. Electrical characteristics of this component were quite difficult to find out and understand, resulting in large amount of experimentation.
 
-In addition to electromagnet coil itself, a flyback diode is required to handle voltage surges caused when power is switched off (by disconnecting [[power supply]] or by the [switching circuit](#switching-circuit)). Some sources also say that a power resistor helps to dissipate currents when switching, but this application works well without it.
+In addition to electromagnet coil itself, a flyback diode is required to handle voltage surges caused when power is switched off (by disconnecting [[power supply]] or by the [switching circuit](#switching-circuit)). The diode has to be capable of letting the 3 A current of the electromagnet through. Some sources also say that a power resistor helps to dissipate currents when switching, but this application works well without it.
 
 As power dissipation in the electromagnet may get quite high (Tesla Downunder quotes 240 W!), cooling is needed.
 
