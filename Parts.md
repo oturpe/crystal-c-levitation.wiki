@@ -14,6 +14,7 @@ Note that list only includes parts that are part of the electronics. Encasing an
 4. 1x heat sink for TO-220
 5. 1x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
 6. 1x [RS-75-24](http://www.meanwell.com/search/RS-75/RS-75-spec.pdf) power supply
+7. 1x [SR560](http://pdf.datasheetcatalog.com/datasheet/bytes/SR530.pdf) diode
 
 And following generic components in additions:
 
