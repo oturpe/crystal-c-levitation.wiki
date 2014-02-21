@@ -1,5 +1,0 @@
-Levitating object can be anything that is not too heavy, is symmetrical enough and has a permanent magnet on top. The piece in exhibition is a long, thing glass vial topped by a stack of permanent magnets weighing about 250 g with the liquid inside.
-
-It seems that not only the weight, but also shape plays a large role.
-
-As a passive addition to feedback system, the bottom of the object can also contain permanent magnets. In this case, if there is a mass of copper below the magnet, they will inhibit object's movement downwards, thus adding to stability of system. It also seems that this kind of arrangement help to kill oscillations that easily develop in the system. Copper should not be more than a few centimeters away from the magnets it is stalling. More is better than less - at least hundreds of grams should probably be used.
