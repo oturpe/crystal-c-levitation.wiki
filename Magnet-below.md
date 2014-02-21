@@ -1,9 +1,8 @@
 _Note: Magnet-below is an abandoned design. This information is only retained for documenting the history of the project._
 
-Magnet-below subsystem consists of a ring of electromagnets that strives to create a magnetic field that supports [[levitating object]] in air due to permanent magnets attached to it. 
+Magnet-below design consists of a ring of electromagnets that strives to create a magnetic field that supports [[levitating object]] in air due to permanent magnets attached to it. 
 
-A single electromagnet directly below the object will not do. Such arrangement, even though capable of 
-generating push away from ground, is not stable: At slightest deviation from the stable position, the levitating object would feel torque *away* from the stable position, eventually (and quickly!) tipping it over. In particular, this reverses the order of magnetic poles in the object. Then it would be attracted to the electromagnet and crash down.
+A single electromagnet directly below the object will not do. Such arrangement, even though capable of generating push away from ground, is not stable: At slightest deviation from the stable position, the levitating object would feel torque *away* from the stable position, eventually (and quickly!) tipping it over. In particular, this reverses the order of magnetic poles in the object. Then it would be attracted to the electromagnet and crash down.
 
 Problems of single magnet as described above can be hopefully avoided by using a ring. Then. each magnet in the ring contributes some push for the object levitating in the center of the ring. They also provide stability, for if the object's stable position is disturbed, one side of it moves nearer to magnets at that side, whereas in the opposite side distance to electromagnets increase. This creates a torque that pushes the object back to stable position.
 
