@@ -1,6 +1,6 @@
-Supplies power for other parts. The main problem here is that different components have very different requirements. The big user is the [[upper electromagnet]], which was after much experimentation found to require 24 V/3 A, provided by a switching mode power supply [RS-75-24].
+Supplies power for other parts. The main problem here is that different components have very different requirements. The big user is the [[upper electromagnet]], which was after much experimentation found to require 24 V/3 A, provided by a switching mode power supply [RS-150-24].
 
-[RS-75-24]: http://www.meanwell.com/search/RS-75/RS-75-spec.pdf
+[RS-150-24]: http://www.meanwell.com/search/RS-150/RS-150-spec.pdf
 
 As Arduino cannot be powered from such source, an additional 12 V supply is needed. It was converted from wall-wart DC adapter found lying around was added. This was also useful for powering the ventilating fans.
 
