@@ -4,7 +4,7 @@ This page lists required components and rationale for their choice.
 
 The below list contains components that were used to construct the machine. Below there is a rationale section, written during initial design phase and discussing options. It is quite heavily behind the time and of little interest, but retained for historical documentation.
 
-Parts in this list represent actual components used in the project, sometimes different from what is listed in rationale below. Differences are the result of availability of components and search for quick delivery times.
+Parts in this list represent actual components used in the project, sometimes different from what is listed in rationale below. Differences are the result of availability of components, search for quick delivery times and revising design.
 
 Note that list only includes parts that are part of the electronics. Encasing and other construction work requires more parts. Especially the electromagnet is difficult to build.
 
@@ -13,7 +13,7 @@ Note that list only includes parts that are part of the electronics. Encasing an
 3. 1x [TIP41C](http://pdf.datasheetcatalog.com/datasheet/stmicroelectronics/4144.pdf) transistor
 4. 1x heat sink for TO-220
 5. 1x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
-6. 1x [RS-75-24](http://www.meanwell.com/search/RS-75/RS-75-spec.pdf) power supply
+6. 1x [RS-150-24](http://www.meanwell.com/search/RS-150/RS-150-spec.pdf) power supply
 7. 1x [SR560](http://pdf.datasheetcatalog.com/datasheet/bytes/SR530.pdf) diode
 
 And following generic components in additions:
