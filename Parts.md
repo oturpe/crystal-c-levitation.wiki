@@ -10,7 +10,7 @@ Note that list only includes parts that are part of the electronics. Encasing an
 
 1. 1x [SS49E](http://sensing.honeywell.com/honeywell-sensing-ss39et-ss49e-ss59et-product-sheet-005850-3-en.pdf) Hall effect sensor
 2. 1x [PN2222A](http://www.fairchildsemi.com/ds/PN/PN2222A.pdf) transistor
-3. 1x [TIP41C](http://pdf.datasheetcatalog.com/datasheet/stmicroelectronics/4144.pdf) transistor
+3. 1x [TIP41C](http://www.st.com/web/en/resource/technical/document/datasheet/CD00142950.pdf) transistor
 4. 1x heat sink for TO-220
 5. 1x [LM324](http://www.ti.com/lit/ds/symlink/lm324.pdf) opamp
 6. 1x [RS-150-24](http://www.meanwell.com/search/RS-150/RS-150-spec.pdf) power supply
