@@ -1,11 +1,12 @@
 # Crystal C levitation machine
 
-This is the project page for [Jaša][jasa]'s [Crystal C][crystalc] project's levitation machine. Project is still ongoing and this Wiki updated according to (mostly) needs of the project.
+This is the project page for [Jaša][jasa]'s [Crystal C][crystalc] project's levitation machine. Levitation machine was constructed in November 2013 and diplayed first in February 2014 in [Tobačna 001][t001] and later in New York edition of Crystal C.
 
 [crystalc]:http://www.crystal-c.org/
-[jasa]: http://jasha.org
+[jasa]: http://jasha.org/
+[t0001]: http://www.mgml.si/kulturni-center-tobacna-001/
 
-When finished, this Wiki will stabilize and act as technical documentation of the machine.
+This wiki was used for taking notes during the project. Now it serves as technical and historical documentation.
 
 ## Description
 
